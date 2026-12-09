@@ -24,4 +24,4 @@ Random encounters with wild pokemon
 
 Adding support for different types of balls (Pokeballs, Great Balls, Ultra Balls, etc), which have different chances of catching pokemon
 
-Nearly there!
+Nearly there! But not feeling a 10 atm
